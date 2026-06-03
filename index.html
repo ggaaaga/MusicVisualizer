@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Visualizer</title>
+    <style>
+      body { margin: 0; }
+      canvas { display: block; }
+      #hoverzone {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 80px;
+        height: 80px;
+      }
+
+      #ui {
+        opacity: 0.0;
+        pointer-events: none;
+      }
+
+      #hoverzone:hover #ui {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      h2 {
+       color:brown;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="hoverzone">
+      <div id="ui">
+        <input id="file" type="file" accept="audio/*" />
+        <button id="play">Play</button>
+        <label>Blobs!</label>
+        <input type="checkbox" id="switch"></label>
+        <label for="brightness">Craziness</label>
+        <input id ="brightness" type="range" min="0" max="50" value="20"/>
+        <h2 id="bss">init</h2>
+        <h2 id="mid">init</h2>
+        <h2 id="treb">init</h2>
+        <h2 id="loud">init</h2>
+      </div>
+    </div>
+    
+    <audio id="audio" crossorigin="anonymous"></audio>
+    <canvas id="canvas"></canvas>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

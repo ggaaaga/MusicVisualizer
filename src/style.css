@@ -1,0 +1,21 @@
+body { margin: 0; overflow: hidden; }
+      canvas { display: block; }
+      #hoverzone {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 80px;
+      height: 80px;
+    }
+
+    #ui {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    #hoverzone:hover #ui {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
